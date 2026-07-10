@@ -1,1 +1,3 @@
 my name is pranjali chavan
+this is my sample text file.
+i am updating this file in github
